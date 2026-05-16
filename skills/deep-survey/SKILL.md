@@ -5,7 +5,7 @@ description: Precise, targeted investigation of a specific sub-problem — few p
 
 # Deep Survey
 
-**Purpose**: 精准搜索，全量精读 — precise investigation of a specific sub-problem. Not broad, not exhaustive — targeted and thorough.
+**Purpose**: Precise search, full-depth reading — precise investigation of a specific sub-problem. Not broad, not exhaustive — targeted and thorough.
 
 **When to use**: User knows exactly what they're looking for and needs precise, detailed understanding. E.g., "How exactly does DPO handle the reward model?" or "What are all the variants of LoRA rank adaptation?"
 

@@ -9,7 +9,7 @@ Autonomous Literature Survey Engine — select the right paradigm, execute with 
 
 ## Design Philosophy
 
-**兵法书 (Strategy Book) — autonomous execution, minimal dialogue.**
+**Strategy Book — autonomous execution, minimal dialogue.**
 
 After brief intake (if needed), CC selects a strategy and executes autonomously. The user receives a structured survey output, not a conversation. CC has full autonomy over tactic sequencing, iteration, budget allocation, and saturation judgment. The only hard constraints are the budget table (quantitative floors, ±10% flexibility) and quality gates from imported base SOPs.
 

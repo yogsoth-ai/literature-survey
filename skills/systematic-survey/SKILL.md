@@ -5,7 +5,7 @@ description: Exhaustive PRISMA-style literature survey — comprehensive coverag
 
 # Systematic Survey
 
-**Purpose**: 深而全 — exhaustive coverage of all related work on a specific question. PRISMA-style rigor.
+**Purpose**: Deep and exhaustive — exhaustive coverage of all related work on a specific question. PRISMA-style rigor.
 
 **When to use**: User needs to demonstrate comprehensive literature coverage (e.g., for a survey paper's related work section, or gap analysis requiring complete picture).
 

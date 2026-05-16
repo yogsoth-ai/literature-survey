@@ -5,7 +5,7 @@ description: Broad landscape mapping strategy — quickly understand what exists
 
 # Scoping Survey
 
-**Purpose**: 广而浅 — map the landscape of a field quickly. Understand what exists, who's working on what, and where the boundaries are.
+**Purpose**: Broad and shallow — map the landscape of a field quickly. Understand what exists, who's working on what, and where the boundaries are.
 
 **When to use**: User is entering a new field, needs orientation before committing to deeper investigation.
 

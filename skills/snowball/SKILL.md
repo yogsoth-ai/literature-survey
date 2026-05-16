@@ -5,7 +5,7 @@ description: Citation-chain-driven literature survey starting from seed papers. 
 
 # Snowball
 
-**Purpose**: 种子出发，前向/后向追踪 — start from known seed papers and trace the research lineage in both directions.
+**Purpose**: Seed-first, forward/backward tracing — start from known seed papers and trace the research lineage in both directions.
 
 **When to use**: User already has key papers and wants to find everything connected to them — what they built on, what built on them.
 

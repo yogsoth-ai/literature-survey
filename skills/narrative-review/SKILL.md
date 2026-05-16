@@ -5,7 +5,7 @@ description: Theory-driven literature review for building arguments and framewor
 
 # Narrative Review
 
-**Purpose**: 灵活主观，理论驱动 — build a theoretical argument supported by literature. Not objective coverage, but persuasive framing.
+**Purpose**: Flexible, subjective, theory-driven — build a theoretical argument supported by literature. Not objective coverage, but persuasive framing.
 
 **When to use**: User is writing a position paper, survey introduction, or needs to construct a coherent narrative around a research theme.
 
