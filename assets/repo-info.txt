@@ -1,0 +1,3 @@
+literature-survey
+
+Autonomous Literature Survey Engine — 5 research paradigms (scoping, systematic, deep, narrative, snowball) for systematic academic investigation.
